@@ -28,8 +28,7 @@ META = {
         'animated lessons, and a coach that explains your mistakes right on the table), how I tested it, and where '
         'I want to take it next.'
     ),
-    'ccs': ['Applied computing → Interactive learning environments', 'Software and its engineering → Software development methods',
-            'Human-centered computing → Web-based interaction'],
+    'ccs': ['Interactive learning environments', 'Software development methods', 'Web-based interaction'],
     'keywords': 'AI coding agents, generative AI, gamification, adaptive learning, blackjack',
     'acm_ref': ('Henry Chambers. 2026. Felt & Fortune: Building a Gamified Blackjack Coach with an AI Coding Agent. '
                 'Final project report, AME 434/534: Machine Learning for Media Arts, Arizona State University.'),
@@ -139,7 +138,7 @@ BODY = [
     ('h2', 'Under the hood'),
     ('p', 'The front end is a single-page app in plain HTML, CSS, and JavaScript (33 modules). It talks to a Python '
           'server that only uses the standard library (17 modules), with SQLite for storage and no outside '
-          'dependencies. `engine.py` holds basic strategy, Hi‑Lo counting, 17 index plays, and the Monte Carlo '
+          'dependencies. `engine.py` holds basic strategy, Hi-Lo counting, 17 index plays, and the Monte Carlo '
           'simulator. `bj.js` is a JavaScript copy of it, and a test checks that both agree on every hand. The '
           'server re-grades every lesson before giving out XP, and checkpoint answers never get sent to the browser, '
           'so you can’t cheat. A Capacitor shell wraps the same code for iPhone and Android.'),
@@ -177,7 +176,7 @@ BODY = [
     ('p', 'All 110 automated tests pass. They cover sign-in, placement (claiming a skill you can’t prove doesn’t '
           'skip you ahead), lesson checks, server grading (made-up or skipped answers get rejected), hidden checkpoint '
           'answers, the in-app economy, quests, and the social features. One test checks that the JavaScript and Python '
-          'engines agree on every two-card hand, dealer upcard, rule set, and true count from −6 to +8. Every change '
+          'engines agree on every two-card hand, dealer upcard, rule set, and true count from -6 to +8. Every change '
           'was also clicked through in a browser at phone and desktop sizes.'),
     ('h2', 'User testing'),
     ('p', 'I had my sister, who knew nothing about blackjack, go from the placement survey through her first lesson. '
