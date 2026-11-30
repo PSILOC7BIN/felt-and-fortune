@@ -15,3 +15,7 @@ android/app/build/
 ios/App/build/
 ios-build/
 public/dist/
+# Class demo output (new link every run; made by scripts/class_demo.py)
+presentation/final/*_LIVE.pptx
+presentation/final/class-demo-qr.html
+presentation/final/Felt_and_Fortune_Slides_Review.html

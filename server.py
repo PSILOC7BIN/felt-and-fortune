@@ -634,4 +634,6 @@ if __name__=='__main__':
     threading.Thread(target=reminder_loop,daemon=True).start()
     host=os.environ.get('HOST','127.0.0.1');port=int(os.environ.get('PORT','8000'))
     print(f'Felt & Fortune free preview: http://{host}:{port}',flush=True)
-    ThreadingHTTPServer((host,port),Handler).serve_forever()
+    # A page loads ~50 files at once; the default backlog of 5 makes proxies and tunnels drop some with 502s.
+    class Server(ThreadingHTTPServer): request_queue_size=128; daemon_threads=True
+    Server((host,port),Handler).serve_forever()
