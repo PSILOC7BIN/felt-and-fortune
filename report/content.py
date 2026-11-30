@@ -215,7 +215,7 @@ BODY = [
           'right model for the job, turned my prompts into a real app.'),
 ]
 
-ACKNOWLEDGMENTS = ('I built the app, much of its research, and drafts of this report with Claude Code (Claude Sonnet '
+ACKNOWLEDGMENTS = ('I built the app and much of its research with Claude Code (Claude Sonnet '
                    '5.5, then Claude Opus 5.5). I set the goals and the design, tested everything, and I’m responsible '
                    'for the final work. Thanks to my sister and brother for testing it.')
 
