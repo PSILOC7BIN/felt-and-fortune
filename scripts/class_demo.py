@@ -69,7 +69,8 @@ def qr_svg(url, scale):
     import segno
     import io
     buf = io.BytesIO()
-    segno.make(url, error='m').save(buf, kind='svg', scale=scale, border=2, dark='#1C1C1E', light='#FFFFFF', xmldecl=False, svgns=True)
+    segno.make(url, error='m').save(buf, kind='svg', scale=scale, border=2, dark='#1C1C1E', light='#FFFFFF', xmldecl=False, svgns=True,
+                                    omitsize=True)  # viewBox only, so CSS can size it
     return buf.getvalue().decode('utf-8')
 
 
@@ -118,12 +119,42 @@ def write_live_deck(url):
 
 
 def write_qr_page(url):
-    QR_PAGE.write_text(f'''<!doctype html><html><head><meta charset="utf-8"><title>Try Felt &amp; Fortune</title>
-<style>body{{margin:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3vh;
-background:#0A5FD1;font-family:Inter,Arial,sans-serif;color:#F7F7FA}}h1{{margin:0;font-size:6vh}}
-.qr{{background:#fff;border-radius:4vh;padding:3vh}}.qr svg{{width:60vh;height:60vh;display:block}}p{{margin:0;font-size:3vh}}</style></head>
-<body><h1>Try Felt &amp; Fortune on your phone</h1><div class="qr">{qr_svg(url, 10)}</div><p>{html.escape(url)}</p></body></html>''',
-                       encoding='utf-8')
+    """Full-screen backup page in the deck's style: blue background, white card with the code."""
+    short = html.escape(url.replace('https://', ''))
+    QR_PAGE.write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Try Felt &amp; Fortune</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{{box-sizing:border-box}}
+html,body{{margin:0;height:100%}}
+body{{background:#0A5FD1;color:#F7F7FA;font-family:Inter,Arial,sans-serif;display:flex;align-items:center;justify-content:center;
+     padding:6vh 7vw;gap:6vw}}
+.text{{flex:1 1 0;max-width:46vw}}
+.eyebrow{{margin:0 0 2.2vh;font:800 clamp(14px,2.2vh,26px) Nunito,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#CFE3FF}}
+h1{{margin:0;font:900 clamp(40px,10vh,128px)/1.02 Nunito,Arial,sans-serif;letter-spacing:-.02em}}
+.lead{{margin:3.5vh 0 0;font-size:clamp(18px,3.1vh,36px);line-height:1.45;color:#E3EEFF;max-width:36ch}}
+ol{{margin:3vh 0 0;padding-left:1.3em;font-size:clamp(16px,2.6vh,30px);line-height:1.6;color:#E3EEFF}}
+.card{{flex:0 0 auto;background:#FFFFFF;border-radius:4.5vh;padding:4vh 4vh 3vh;box-shadow:0 1.2vh 0 #0050A8;
+      display:flex;flex-direction:column;align-items:center;gap:2vh}}
+.card .label{{margin:0;font:900 clamp(18px,3.6vh,42px) Nunito,Arial,sans-serif;color:#1C1C1E}}
+.card svg{{display:block;width:min(56vh,40vw);height:min(56vh,40vw)}}
+.card .url{{margin:0;font:700 clamp(12px,1.9vh,22px) Inter,Arial,sans-serif;color:#4A4A50;max-width:min(56vh,40vw);
+      text-align:center;overflow-wrap:anywhere}}
+@media (max-aspect-ratio:1/1){{body{{flex-direction:column;text-align:center}}.text{{max-width:none}}ol{{display:none}}
+  .card svg{{width:70vw;height:70vw}}.card .url{{max-width:70vw}}}}
+</style></head><body>
+<div class="text">
+  <p class="eyebrow">Live demo</p>
+  <h1>Try it on your phone.</h1>
+  <p class="lead">Point your camera at the code, then:</p>
+  <ol><li>Tap <b>Get started</b></li><li>Take the placement survey</li><li>Play your first lesson</li></ol>
+</div>
+<div class="card">
+  <p class="label">Scan me</p>
+  {qr_svg(url, 10)}
+  <p class="url">{short}</p>
+</div>
+</body></html>''', encoding='utf-8')
 
 
 def main():
