@@ -19,10 +19,6 @@ Rehearse aloud; most slides are 40–60 seconds.
 | 18–19 | Future plans, significance | 1:30 |
 | 20 | Live demo and Q&A | 2:00+ |
 
-## Still to fill in (shown in orange on the slides)
+## Still to fill in
 
-- Course number and name (cover)
-- What Sonnet 5.5 did well and why you switched to Opus 5.5 (slide 6 notes)
-- Course objectives (slide 19)
-- Oct–Nov milestones (slide 3 notes)
-- Notes: how the Sep–Nov prototype was built (slide 3) and whether the classmate study ran (slide 17)
+Nothing. Rehearse aloud to check timing.

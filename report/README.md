@@ -20,10 +20,4 @@ This prints the word count, any `[placeholders]` still left, the page count, and
 
 ## Still to fill in
 
-- Course number and name, institution, and email (author block and reference line)
-- Section 3.1: two or three Oct–Nov milestones with rough dates
-- Section 3.3: what Sonnet 5.5 did well and why you switched to Opus 5.5
-- Section 6.2: whether the proposal’s peer study was run. Don’t report results that weren’t collected.
-- Section 7: how the project meets the course objectives
-- Acknowledgments: confirm the AI-tool wording matches the course policy
-- References 14 and 15 (Apple, W3C): open each link and add the date you accessed it. Double-check every reference before submitting.
+Nothing. Double-check every reference before submitting.
