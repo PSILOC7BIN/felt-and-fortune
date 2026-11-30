@@ -1,6 +1,6 @@
 # Final presentation
 
-A 15-minute deck (20 slides, with timed speaker notes on every slide), due November 30. It covers how the app was built with Claude Code (the loop, the prompts, the model, lessons learned), how the app works, evaluation, and future plans.
+A 15-minute deck (21 slides, with timed speaker notes on every slide), due November 30. It covers how the app was built with Claude Code (the loop, the prompts, the model, lessons learned), how the app works, evaluation, and future plans.
 
 - **Deck:** https://claude.ai/artifact/UuDLe89oPkckAEhh2xcrYJ (private until you share it from the page’s Share menu; it downloads as PowerPoint or PDF)
 - **Source:** `project/deck.json` (slide order and sections), `project/deck.css` (shared styles), `project/slides/*.html` (one file per slide, with notes in `<aside>`)
@@ -22,6 +22,7 @@ Rehearse aloud; most slides are 40–60 seconds.
 ## Still to fill in (shown in orange on the slides)
 
 - Course number and name (cover)
-- Other models you tried, if any (slide 6)
+- What Sonnet 5.5 did well and why you switched to Opus 5.5 (slide 6 notes)
 - Course objectives (slide 19)
+- Oct–Nov milestones (slide 3 notes)
 - Notes: how the Sep–Nov prototype was built (slide 3) and whether the classmate study ran (slide 17)

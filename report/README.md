@@ -21,8 +21,8 @@ This prints the word count, any `[placeholders]` still left, the page count, and
 ## Still to fill in
 
 - Course number and name, institution, and email (author block and reference line)
-- Section 3.1: how the September–November prototype was built and with which tools
-- Section 3.2: any experience with other models (the logs only show Claude Opus 5.5)
+- Section 3.1: two or three Oct–Nov milestones with rough dates
+- Section 3.3: what Sonnet 5.5 did well and why you switched to Opus 5.5
 - Section 6.2: whether the proposal’s peer study was run. Don’t report results that weren’t collected.
 - Section 7: how the project meets the course objectives
 - Acknowledgments: confirm the AI-tool wording matches the course policy
