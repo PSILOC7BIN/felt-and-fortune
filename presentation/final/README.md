@@ -1,28 +1,27 @@
 # Final presentation
 
-A 15-minute deck (17 slides shown plus 1 hidden backup, with timed speaker notes on every slide), due November 30.
+A 15-minute deck (20 slides, with timed speaker notes on every slide), due November 30. It covers how the app was built with Claude Code (the loop, the prompts, the model, lessons learned), how the app works, evaluation, and future plans.
 
 - **Deck:** https://claude.ai/artifact/UuDLe89oPkckAEhh2xcrYJ (private until you share it from the page’s Share menu; it downloads as PowerPoint or PDF)
 - **Source:** `project/deck.json` (slide order and sections), `project/deck.css` (shared styles), `project/slides/*.html` (one file per slide, with notes in `<aside>`)
 - **Screenshots:** uploaded to the deck from `../../report/figures/`
 
-## Timing (about 14 minutes of slides; with the demo, that’s just over 15)
+## Timing (about 15 minutes including the demo)
 
-Rehearse aloud. To fit 15 minutes, keep the demo to about one minute.
+Rehearse aloud; most slides are 40–60 seconds.
 
-| # | Slide | Time |
+| # | Slides | Time |
 |---|---|---|
-| 1 | Cover | 0:40 |
-| 2–3 | Problem, what the proposal promised | 1:40 |
-| 4–5 | Journey, the pivot | 1:45 |
-| 6–11 | Survey, planner, plan, path, lessons, seven tools | 5:40 |
-| 12–13 | Design, evaluation (Architecture is a hidden backup) | 1:50 |
-| 14–16 | Challenges, significance, future work | 2:30 |
-| 17 | Live demo and Q&A | 2:00+ |
+| 1–3 | Cover, problem, journey | 2:25 |
+| 4–7 | Building with Claude Code: loop, prompts, models, lessons learned | 3:50 |
+| 8–14 | The app: pivot, survey, planner, path, lessons, tools, motivation | 5:20 |
+| 15–17 | Design, architecture, evaluation | 2:20 |
+| 18–19 | Future plans, significance | 1:30 |
+| 20 | Live demo and Q&A | 2:00+ |
 
 ## Still to fill in (shown in orange on the slides)
 
 - Course number and name (cover)
-- User-testing results (slide 13)
-- Course objectives (slide 15)
-- October–November specifics (slide 4 notes) and the AI-requirement note (slide 5 notes)
+- Other models you tried, if any (slide 6)
+- Course objectives (slide 19)
+- Notes: how the Sep–Nov prototype was built (slide 3) and whether the classmate study ran (slide 17)

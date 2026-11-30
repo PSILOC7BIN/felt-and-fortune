@@ -1,0 +1,20 @@
+<section id="workflow">
+<p class="eyebrow">How I built it</p>
+<h2 class="title">A conversation loop with an AI agent</h2>
+<div class="row" style="margin-top:64px;align-items:stretch;gap:20px">
+<div class="card in" style="--i:0"><p class="card-label lbl-blue">1 · Describe</p><p class="card-text">I describe a goal or problem, often with a screenshot.</p></div>
+<x-icon name="Play" style="width:40px;height:40px;color:#B9B9C3;align-self:center"></x-icon>
+<div class="card in" style="--i:1"><p class="card-label lbl-orange">2 · Build</p><p class="card-text">The agent reads the code, researches, plans, and edits.</p></div>
+<x-icon name="Play" style="width:40px;height:40px;color:#B9B9C3;align-self:center"></x-icon>
+<div class="card in" style="--i:2"><p class="card-label lbl-green">3 · Check</p><p class="card-text">It runs the tests, clicks through in a browser, commits.</p></div>
+<x-icon name="Play" style="width:40px;height:40px;color:#B9B9C3;align-self:center"></x-icon>
+<div class="card in" style="--i:3"><p class="card-label lbl-purple">4 · Test</p><p class="card-text">I try it on my phone and say what’s still wrong.</p></div>
+</div>
+<div class="row" style="margin-top:56px">
+<div class="card in" style="--i:4"><p class="big">3</p><p class="card-text">days of building</p></div>
+<div class="card in" style="--i:5"><p class="big orange">~35</p><p class="card-text">prompts from me</p></div>
+<div class="card in" style="--i:6"><p class="big green">47</p><p class="card-text">commits</p></div>
+<div class="card in" style="--i:7"><p class="big purple">110</p><p class="card-text">tests passing</p></div>
+</div>
+<aside>About 60 seconds. Every change followed the same loop. I described what I wanted, or what felt wrong, in plain English, usually with a screenshot. Claude Code read the code, did research when the question needed it, made a plan, and edited the files. Then it checked its own work: it ran the test suite and opened the site in a built-in browser, clicking through at phone and desktop sizes to catch things like clipped buttons. It committed to Git, and I tested on my own phone and laptop and told it what was still wrong. Over three days that was about thirty-five prompts from me, forty-seven commits, and a test suite that grew to a hundred and ten tests.</aside>
+</section>

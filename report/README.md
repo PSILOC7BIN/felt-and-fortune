@@ -21,8 +21,9 @@ This prints the word count, any `[placeholders]` still left, the page count, and
 ## Still to fill in
 
 - Course number and name, institution, and email (author block and reference line)
-- Section 5.2, User feedback: real results from classmates. Don’t report results that weren’t collected.
-- Section 6.1, Significance: how the project meets the course objectives
-- Section 4: confirm or remove “[and that the course expects one]”
+- Section 3.1: how the September–November prototype was built and with which tools
+- Section 3.2: any experience with other models (the logs only show Claude Opus 5.5)
+- Section 6.2: whether the proposal’s peer study was run. Don’t report results that weren’t collected.
+- Section 7: how the project meets the course objectives
 - Acknowledgments: confirm the AI-tool wording matches the course policy
-- References 13 and 14: open each link and add the date you accessed it. Also double-check every reference before submitting.
+- References 14 and 15 (Apple, W3C): open each link and add the date you accessed it. Double-check every reference before submitting.
